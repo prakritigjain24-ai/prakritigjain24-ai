@@ -1,6 +1,9 @@
-# Hi, I'm Prakriti Jain!
+# Hi, I'm Prakriti Jain! 👋
 
 Aspiring Developer | Computer Science Student
+
+## About Me
+I'm learning programming, Linux, and web development.
 
 ## Skills
 - Linux
@@ -11,8 +14,8 @@ Aspiring Developer | Computer Science Student
 - HTML and CSS
 
 ## Projects
-- DeveloperPortfolio
+- [DeveloperPortfolio](https://github.com/prakritigjain24-ai/DeveloperPortfolio)
 
 ## Connect With Me
-- GitHub: https://github.com/prakritigjain24-ai
-- LinkedIn: https://www.linkedin.com/in/prakriti-jain-01764a3b9/
+- [GitHub](https://github.com/prakritigjain24-ai)
+- [LinkedIn](https://www.linkedin.com/in/prakriti-jain-01764a3b9/)
