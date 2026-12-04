@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Prakriti Jain!
 
-<!--
-**prakritigjain24-ai/prakritigjain24-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring Developer | Computer Science Student
 
-Here are some ideas to get you started:
+## Skills
+- Linux
+- Bash Scripting
+- Git and GitHub
+- REST APIs
+- JSON and jq
+- HTML and CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- DeveloperPortfolio
+
+## Connect With Me
+- GitHub: https://github.com/prakritigjain24-ai
+- LinkedIn: https://www.linkedin.com/in/prakriti-jain-01764a3b9/
